@@ -1,3 +1,3 @@
 void main() {
-    IO.println("Hello Kim!");
+    IO.println("Hello World!");
 }
